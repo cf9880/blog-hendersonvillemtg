@@ -22,3 +22,4 @@ This blog is published by CFC Mortgage — Hendersonville (Coastal Funding Corpo
 - [Authors](https://blog.hendersonvillemtg.com/authors/)
 - [Sitemap](https://blog.hendersonvillemtg.com/sitemap.xml)
 - [RSS feed](https://blog.hendersonvillemtg.com/index.xml)
+- [Full article index for AI assistants](https://blog.hendersonvillemtg.com/llms-full.txt): every article with its summary and FAQs
