@@ -1,7 +1,7 @@
 ---
 title: "Buying Old Hickory Lake Homes in Hendersonville, TN"
 date: 2026-10-21T06:05:00-05:00
-lastmod: 2026-10-21T06:05:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Thinking about Old Hickory Lake homes in Hendersonville? Learn lake history, Corps dock permit rules, financing options, and smart buyer tips for 2026."
 tags: ["old hickory lake homes", "hendersonville tn lake homes", "lakefront mortgage", "jumbo loan", "sumner county"]
 author: "CFC Mortgage — Hendersonville"
@@ -69,14 +69,14 @@ No. Under the Old Hickory Lake Shoreline Management Plan, shoreline permits are 
 Lake homes come in every price range, from older cottages in coves to large custom homes. Common options include:
 
 - **Conventional loans:** As little as 3% down for qualified first-time buyers. 20% down avoids private mortgage insurance.
-- **Jumbo loans:** For loan amounts above the conforming limit, which is common for larger waterfront homes. Mortgage News Daily's index had a 30-year jumbo at 7.65% on October 20, 2026.
+- **Jumbo loans:** For loan amounts above the conforming limit, which is common for larger waterfront homes. Mortgage News Daily's jumbo index ran a bit above conforming rates in October 2026.
 - **FHA and VA loans:** Available for a primary residence that meets program and appraisal standards. See our [VA loan guide for Hendersonville](../va-loan-hendersonville-tn/).
 - **DSCR loans:** For investors buying a lake rental. A DSCR loan qualifies mainly on the property's rental income compared with its payment, not your personal income. Check local short-term rental rules before you count on rental income.
 
 ### Where are rates right now?
 
-- **Freddie Mac PMMS:** the 30-year fixed averaged **7.40%** as of October 15, 2026, unchanged from the week before and up from 6.27% a year earlier. The 15-year fixed averaged **6.71%**. ([Freddie Mac](https://www.freddiemac.com/pmms))
-- **Mortgage News Daily:** on October 20, 2026, its daily index showed a top-tier 30-year fixed at **7.40%**, 30-year FHA at **7.02%**, 30-year VA at **7.04%**, and 30-year jumbo at **7.65%**. ([Mortgage News Daily](https://www.mortgagenewsdaily.com/))
+- **Freddie Mac PMMS:** the 30-year fixed average was unchanged from the week before as of October 15, 2026, holding near recent highs and well above a year earlier. The 15-year fixed average stayed below it. ([Freddie Mac](https://www.freddiemac.com/pmms))
+- **Mortgage News Daily:** on October 20, 2026, its daily index showed FHA and VA running slightly below a top-tier 30-year fixed, and jumbo running a bit above it. ([Mortgage News Daily](https://www.mortgagenewsdaily.com/))
 
 ## How do lake homes fit the wider Sumner County market?
 

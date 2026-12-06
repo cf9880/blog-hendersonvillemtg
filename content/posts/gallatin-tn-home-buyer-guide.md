@@ -1,6 +1,7 @@
 ---
 title: "Buying a Home in Gallatin TN: 2026 Holiday Buyer Guide"
 date: 2026-12-01T06:45:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Thinking of buying a home in Gallatin TN? See 2026 prices, holiday events on the square, loan options and how Gallatin compares with Hendersonville."
 tags: ["gallatin tn", "sumner county", "home buying", "holiday events", "first-time home buyer", "usda loans"]
 keywords: ["buying a home in gallatin tn", "gallatin tn home prices", "gallatin tn housing market 2026", "gallatin vs hendersonville", "sumner county home loans"]
@@ -77,7 +78,7 @@ Event details can change, so check with organizers before you go. Touring homes 
 
 ## What Would a Monthly Payment Look Like?
 
-Using Gallatin's $423,216 median as an example, 5% down means a loan of about $402,000. At Freddie Mac's November 25, 2026 average of **7.21%**, principal and interest would be about **$2,730 a month**, before taxes, insurance and mortgage insurance. This is an illustration, not a quote. Your rate depends on credit, down payment and loan type.
+Using Gallatin's $423,216 median as an example, 5% down means a loan of about $402,000. Your monthly payment would include principal and interest on that loan, plus property taxes, homeowners insurance and mortgage insurance. Your rate depends on credit, down payment and loan type, so a preapproval is the best way to see your real payment.
 
 Tennessee has no state income tax on wages, which many relocating buyers like. Property taxes vary by city and county, so ask for the current tax bill on any home you consider.
 

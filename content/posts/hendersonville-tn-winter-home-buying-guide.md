@@ -1,6 +1,7 @@
 ---
 title: "Hendersonville TN Winter Home Buying Guide for 2026"
 date: 2026-10-26T20:30:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Hendersonville TN winter home buying guide: December Sumner County sales data, today's mortgage rates, holiday negotiating tips, and a year-end plan."
 tags: ["hendersonville tn winter home buying", "sumner county housing market", "mortgage rates", "holiday home buying", "old hickory lake"]
 keywords: ["hendersonville tn winter home buying", "buying a house in hendersonville in december", "sumner county home prices", "close before year end tennessee"]
@@ -14,7 +15,7 @@ faq:
   - q: "What were Sumner County home prices last December?"
     a: "Redfin data, which uses RealTracs MLS figures, showed a Sumner County median sale price of about $442,000 in December 2025. More recently, the September 2026 county median was $446,000."
   - q: "What are mortgage rates in Tennessee right now?"
-    a: "Mortgage News Daily reported a 7.33% average 30-year fixed rate on October 26, 2026, with FHA at 6.96% and VA at 6.98%. Freddie Mac's October 22 survey showed 7.32%. Your own rate depends on credit, down payment, and loan type."
+    a: "In late October 2026, Mortgage News Daily's 30-year fixed index was near a one-month low, with FHA and VA a bit lower, and Freddie Mac's survey eased slightly; both were well above a year earlier. Your own rate depends on credit, down payment, and loan type."
   - q: "Can I close on a Hendersonville home before December 31?"
     a: "Often yes, if you're under contract by about late November. Most financed purchases take 30 to 45 days, and holiday closures can slow down appraisals and title work."
   - q: "What should I check when touring a Middle Tennessee home in winter?"
@@ -31,7 +32,7 @@ Here's a look at last winter's numbers, today's rates, and a plan for closing be
 
 - **Slower pace:** Sumner County homes took a median of about 89 days to sell in December 2025 (Redfin).
 - **Regional sales grew:** Greater Nashville closings rose 4% in December 2025, to 2,966.
-- **Rates today:** 7.33% average 30-year fixed (Mortgage News Daily, October 26, 2026).
+- **Rates today:** near a one-month low, but well above last year (Mortgage News Daily, October 26, 2026).
 - **Winter checks:** heating, pipes, roof, and drainage matter more in Middle Tennessee winters.
 - **Timing:** go under contract by late November if you want to close by December 31.
 
@@ -60,15 +61,13 @@ For a fresher read, the Sumner County median was $446,000 in September 2026, wit
 
 ## How Do Today's Mortgage Rates Affect a Winter Purchase?
 
-On October 26, 2026, [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates/mnd) reported these averages:
+On October 26, 2026, [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates/mnd) reported these trends:
 
-- 30-year fixed: **7.33%**
-- 15-year fixed: **6.99%**
-- FHA: **6.96%**
-- VA: **6.98%**
-- Jumbo: **7.60%**
+- 30-year fixed: near its lowest level in more than a month
+- 15-year fixed, FHA and VA: running a bit below the 30-year
+- Jumbo: running a bit above the 30-year
 
-The 30-year average was 1.14 points higher than a year earlier. Freddie Mac's [Primary Mortgage Market Survey](https://www.freddiemac.com/pmms) showed 7.32% for October 22.
+The 30-year average was still well above where it stood a year earlier. Freddie Mac's [Primary Mortgage Market Survey](https://www.freddiemac.com/pmms) showed a slight dip for October 22.
 
 At these rates, every dollar of seller credit counts. A credit can pay for closing costs or buy down your rate. With area prices near or above $440,000, compare conforming and jumbo limits early if you're shopping lake homes.
 

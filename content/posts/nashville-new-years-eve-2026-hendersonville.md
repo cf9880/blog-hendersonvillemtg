@@ -1,6 +1,7 @@
 ---
 title: "Nashville New Year's Eve 2026: Big Bash Guide for Hendersonville"
 date: 2026-11-28T14:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Nashville's Big Bash on Dec. 31, 2026, is free with Little Big Town, The Red Clay Strays and HARDY. Get times and tips, plus 2027 home goals for Hendersonville."
 tags: ["nashville new years eve", "big bash", "hendersonville tn", "holiday events", "2027 home buying", "middle tennessee"]
 keywords: ["nashville new years eve 2026", "nashville big bash 2026", "music note drop nashville", "new years eve near hendersonville tn", "buying a home in hendersonville 2027"]
@@ -65,7 +66,7 @@ FHFA raised Sumner County's 2027 one-unit conforming loan limit to $1,086,750. T
 
 ### Rates
 
-Freddie Mac's 30-year average was 7.21% on November 25, 2026. Fannie Mae's November forecast expects about 7.2% on average in 2027. Forecasts can change.
+Freddie Mac's 30-year average stayed near recent highs in late November 2026, and Fannie Mae's November forecast expects 2027 rates to stay close to today's levels. Forecasts can change.
 
 ## How Do You Start the New Year Ready to Buy?
 

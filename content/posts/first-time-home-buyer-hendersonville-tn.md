@@ -1,7 +1,7 @@
 ---
 title: "First-Time Home Buyer Guide for Hendersonville, TN 2026"
 date: 2026-10-21T06:15:00-05:00
-lastmod: 2026-10-21T06:15:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "A first-time home buyer guide for Hendersonville, TN: FHA, conventional, VA and USDA options, 2026 local prices, and a little hometown history too."
 tags: ["first-time home buyer hendersonville tn", "fha loan hendersonville", "usda loan sumner county", "hendersonville history", "conventional loan"]
 author: "CFC Mortgage — Hendersonville"
@@ -29,7 +29,7 @@ Hendersonville has grown from a tiny new city into one of the biggest suburbs in
 - **Get preapproved first.** It shows sellers you're serious and tells you your real budget.
 - **Low down payment loans exist:** 3% conventional (for qualified buyers), 3.5% FHA, $0 VA, and $0 USDA in eligible areas.
 - **Sumner County's September 2026 median sale price was $446,000** (RealTracs via Grant Hammond, preliminary).
-- **Rates matter:** Freddie Mac's 30-year average was **7.40%** on October 15, 2026.
+- **Rates matter:** Freddie Mac's 30-year average held near recent highs in mid-October 2026.
 
 ## From 262 residents to more than 64,000
 
@@ -62,7 +62,7 @@ A **conventional loan** isn't backed by a government agency. Qualified first-tim
 
 ### FHA loans
 
-An **FHA loan** is insured by the Federal Housing Administration. It allows **3.5% down** with a qualifying credit score and is often more flexible about credit history. FHA loans carry mortgage insurance premiums. Mortgage News Daily's index had a 30-year FHA rate at **7.02%** on October 20, 2026.
+An **FHA loan** is insured by the Federal Housing Administration. It allows **3.5% down** with a qualifying credit score and is often more flexible about credit history. FHA loans carry mortgage insurance premiums. Mortgage News Daily's index showed 30-year FHA rates running slightly below conventional rates on October 20, 2026.
 
 ### VA loans
 
@@ -78,8 +78,8 @@ According to Grant Hammond's preliminary RealTracs analysis, Sumner County had *
 
 ## Where are mortgage rates today?
 
-- **Freddie Mac PMMS:** the 30-year fixed averaged **7.40%** as of October 15, 2026, unchanged from the week before and up from 6.27% a year earlier. The 15-year fixed averaged **6.71%**. ([Freddie Mac](https://www.freddiemac.com/pmms))
-- **Mortgage News Daily:** on October 20, 2026, its daily index showed a top-tier 30-year fixed at **7.40%**, 30-year FHA at **7.02%**, 30-year VA at **7.04%**, and 30-year jumbo at **7.65%**. ([Mortgage News Daily](https://www.mortgagenewsdaily.com/))
+- **Freddie Mac PMMS:** the 30-year fixed average was unchanged from the week before as of October 15, 2026, holding near recent highs and well above a year earlier. The 15-year fixed average stayed below it. ([Freddie Mac](https://www.freddiemac.com/pmms))
+- **Mortgage News Daily:** on October 20, 2026, its daily index showed FHA and VA running slightly below a top-tier 30-year fixed, and jumbo running a bit above it. ([Mortgage News Daily](https://www.mortgagenewsdaily.com/))
 
 Rates have swung a lot this fall. A broker can compare pricing from several lenders so you see more than one offer.
 

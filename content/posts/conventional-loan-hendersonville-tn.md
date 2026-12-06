@@ -1,7 +1,8 @@
 ---
 title: "Conventional Loans in Hendersonville TN: 2026 Guide"
 date: 2026-11-03T06:30:00-06:00
-description: "Conventional loans in Hendersonville TN: Sumner County's $1,029,250 2026 loan limit, 3% down options, PMI rules and a sample payment for local buyers."
+lastmod: 2026-12-06T13:00:00-06:00
+description: "Conventional loans in Hendersonville TN: Sumner County's $1,029,250 2026 loan limit, 3% down options, PMI rules and how a payment is built for local buyers."
 tags: ["conventional loan", "hendersonville tn", "sumner county", "loan limits", "pmi"]
 keywords: ["conventional loan hendersonville tn", "sumner county conforming loan limit 2026", "high balance conforming loan tennessee", "3 percent down conventional loan", "pmi removal"]
 author: "CFC Mortgage — Hendersonville"
@@ -74,15 +75,15 @@ Under the Homeowners Protection Act, you can ask to cancel PMI once your balance
 
 ## What Would a Conventional Payment Look Like?
 
-Here's an illustration for a $475,000 Hendersonville home with 5% down, using Mortgage News Daily's 30-year fixed index of 7.27% on November 2, 2026:
+Here's an illustration for a $475,000 Hendersonville home with 5% down:
 
 | Item | Amount |
 |---|---|
 | Down payment (5%) | $23,750 |
 | Loan amount | $451,250 |
-| Principal and interest | About $3,084/month |
+| Principal and interest | Based on your rate and a 30-year term |
 
-PMI, property taxes, homeowners insurance, and any HOA dues would be added. Freddie Mac's weekly average was 7.24% on October 29. These figures are not quotes.
+PMI, property taxes, homeowners insurance, and any HOA dues would be added. Your rate depends on your credit, down payment and the market, so a preapproval is the best way to see your real payment.
 
 ## Conventional, FHA or USDA?
 

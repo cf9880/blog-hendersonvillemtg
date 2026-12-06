@@ -1,6 +1,7 @@
 ---
 title: "Hendersonville TN History: Rock Castle and Local Landmarks"
 date: 2026-11-19T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Hendersonville TN history in brief: Rock Castle, Daniel Smith, Captain William Henderson and Old Hickory Lake, plus holiday outings and tips for buyers."
 tags: ["hendersonville history", "rock castle", "hendersonville tn", "sumner county", "old hickory lake", "things to do"]
 keywords: ["Hendersonville TN history", "Rock Castle Hendersonville TN", "who was Hendersonville named after", "things to do in Hendersonville TN Thanksgiving", "moving to Hendersonville TN"]
@@ -77,7 +78,7 @@ The Hendersonville Chamber of Commerce says the city has become the largest in S
 
 Hendersonville offers a mix of older lake-area homes and newer subdivisions. If you're drawn to the lake, our guide to [buying homes on Old Hickory Lake](/posts/old-hickory-lake-homes-hendersonville/) covers what to know about shoreline and flood considerations. Our [November 2026 Hendersonville housing market report](/posts/hendersonville-tn-housing-market-november-2026/) has the latest prices and inventory, and [living in Hendersonville, TN](/posts/living-in-hendersonville-tn/) gives an overview of neighborhoods and schools.
 
-Rates are still a key part of the budget. Freddie Mac's 30-year fixed average was 7.11% on November 12, 2026, and Mortgage News Daily's daily index was 7.46% on November 18, 2026. Your rate will depend on your credit, down payment and loan type. Our [winter home buying guide](/posts/hendersonville-tn-winter-home-buying-guide/) explains how to prepare for a holiday-season purchase.
+Rates are still a key part of the budget. Freddie Mac's 30-year fixed average eased to a seven-week low on November 12, 2026, while Mortgage News Daily's daily index stayed near recent highs in mid-November. Your rate will depend on your credit, down payment and loan type. Our [winter home buying guide](/posts/hendersonville-tn-winter-home-buying-guide/) explains how to prepare for a holiday-season purchase.
 
 ## Frequently Asked Questions
 

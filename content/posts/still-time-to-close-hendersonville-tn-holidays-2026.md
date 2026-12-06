@@ -1,6 +1,7 @@
 ---
 title: "Still Time to Close a Hendersonville TN Home This Year"
 date: 2026-11-15T07:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Still time to close a Hendersonville TN home this year? Average closings take about 37 days, so a year-end move-in is realistic if you start now."
 tags: ["hendersonville home buying", "closing timeline", "holidays", "year-end", "Sumner County", "Hendersonville TN"]
 keywords: ["still time to close Hendersonville TN home", "buy a house in Hendersonville before year-end", "Hendersonville mortgage closing timeline", "move in before the holidays Hendersonville TN", "best mortgage company for Hendersonville TN home buyers"]
@@ -59,7 +60,7 @@ Some families also prefer to move during winter break so a job or school change 
 
 Nationally, NAR reported a **5.1-month supply** of existing homes in October 2026, up from 4.4 months a year earlier, with a median price of **$416,700**. Local Sumner County conditions still vary, so rely on current listings and your agent's advice.
 
-Freddie Mac's 30-year average was **7.11%** on November 12, 2026, the lowest level in seven weeks. That is a national conventional average, not a quote.
+Freddie Mac's 30-year average fell to its lowest level in seven weeks on November 12, 2026. That is a national conventional average, not a quote.
 
 If you are new to the area, our [living in Hendersonville](/posts/living-in-hendersonville-tn/) guide and [first-time buyer overview](/posts/first-time-home-buyer-hendersonville-tn/) can help you plan the move itself while the loan is in process.
 

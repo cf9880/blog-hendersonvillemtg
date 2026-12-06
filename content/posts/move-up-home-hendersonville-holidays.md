@@ -1,6 +1,7 @@
 ---
 title: "Move-Up Homes in Hendersonville: More Room for the Holidays"
 date: 2026-11-28T17:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Need more room for holiday guests? How move-up buyers in Hendersonville TN use equity, time a sale and purchase, and choose conforming or jumbo loans for 2027."
 tags: ["move-up buyers", "hendersonville tn", "home equity", "bridge loan", "jumbo loans", "sumner county"]
 keywords: ["move up home hendersonville tn", "buying a bigger home hendersonville", "sell and buy at the same time", "bridge loan tennessee", "home equity for down payment"]
@@ -75,7 +76,7 @@ Our [Old Hickory Lake homes guide](/posts/old-hickory-lake-homes-hendersonville/
 
 ## Is Now a Good Time to Move Up?
 
-Your current home may sell for less than at the peak, but the larger home you buy may also have room to negotiate. That balance often favors move-up buyers. Freddie Mac's 30-year average was 7.21% on November 25, 2026. If your current rate is much lower, run the numbers carefully. A loan officer can compare your total monthly cost and show whether keeping, selling or renting your current home makes the most sense.
+Your current home may sell for less than at the peak, but the larger home you buy may also have room to negotiate. That balance often favors move-up buyers. Freddie Mac's 30-year average stayed near recent highs in late November 2026. If your current rate is much lower, run the numbers carefully. A loan officer can compare your total monthly cost and show whether keeping, selling or renting your current home makes the most sense.
 
 ## Frequently Asked Questions
 

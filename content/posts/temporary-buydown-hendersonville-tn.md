@@ -1,6 +1,7 @@
 ---
 title: "Temporary Rate Buydowns in Hendersonville, TN This Winter"
 date: 2026-12-03T06:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "How a seller-paid 2-1 buydown works in Hendersonville, TN, why winter's slower market can help you negotiate one, and the limits on seller concessions."
 tags: ["temporary buydown", "2-1 buydown", "seller concessions", "hendersonville tn", "sumner county", "home buying"]
 keywords: ["temporary buydown hendersonville tn", "2-1 buydown tennessee", "seller paid buydown", "seller concessions sumner county", "lower mortgage payment first year"]
@@ -49,15 +50,15 @@ Fannie Mae allows temporary buydowns on fixed-rate loans for **principal residen
 
 ## How Much Does a 2-1 Buydown Save?
 
-Here's an illustration using a **$400,000** 30-year fixed loan and a 7.45% note rate. That rate is Mortgage News Daily's 30-year fixed average from December 2, 2026, used here only as an example, not a quote:
+Here's how a 2-1 buydown works over the life of a 30-year fixed loan:
 
-| Period | Rate paid | Principal and interest | Monthly savings |
-| --- | --- | --- | --- |
-| Year 1 | 5.45% | $2,258.62 | $524.56 |
-| Year 2 | 6.45% | $2,515.13 | $268.05 |
-| Years 3-30 | 7.45% | $2,783.18 | — |
+| Period | Rate paid | Monthly principal and interest |
+| --- | --- | --- |
+| Year 1 | 2 points below the note rate | Lowest payment |
+| Year 2 | 1 point below the note rate | In between |
+| Years 3-30 | Full note rate | Full payment |
 
-Over two years, the subsidy in this example adds up to about **$9,512**, which is roughly the cost of the buydown. That's about 2.4% of the loan amount. Taxes, insurance and mortgage insurance aren't included, and your actual rate and costs will differ.
+The seller (or builder) pays a lump sum at closing that covers the difference between the reduced payments and the full payment for those two years. The bigger your loan, the larger that subsidy, so ask your loan officer to show the cost and savings for your loan amount. Taxes, insurance and mortgage insurance aren't included.
 
 ## Why Ask for a Buydown Instead of a Price Cut?
 

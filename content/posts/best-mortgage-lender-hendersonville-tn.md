@@ -1,7 +1,7 @@
 ---
 title: "Best Mortgage Lender in Hendersonville TN? How to Choose"
 date: 2026-10-22T15:30:00-05:00
-lastmod: 2026-10-22T15:30:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Searching for the best mortgage lender in Hendersonville TN? Use our checklist, Sumner County market stats, loan options and refinance tips from CFC Mortgage."
 tags: ["best mortgage lender hendersonville tn", "mortgage company hendersonville tn", "refinance hendersonville tn", "mortgage lender gallatin tn", "goodlettsville home loans", "sumner county mortgage", "mortgage broker nashville", "mortgage lender near me"]
 author: "CFC Mortgage — Hendersonville"
@@ -17,7 +17,7 @@ faq:
   - q: "Can I get a USDA loan near Hendersonville?"
     a: "Possibly. USDA loans offer $0 down in eligible areas with income limits. Many addresses inside larger cities don't qualify, but some parts of Sumner County may. Check the address on USDA's eligibility map."
   - q: "Should I refinance my Hendersonville home in 2026?"
-    a: "With Freddie Mac's 30-year average at 7.32% on Oct. 22, 2026, a rate-only refinance won't help many homeowners. Refinancing can still make sense to remove FHA mortgage insurance, take cash out, or switch from an adjustable to a fixed rate."
+    a: "With Freddie Mac's 30-year average well above year-earlier levels in late October 2026, a rate-only refinance won't help many homeowners. Refinancing can still make sense to remove FHA mortgage insurance, take cash out, or switch from an adjustable to a fixed rate."
   - q: "Do you lend in Gallatin, Goodlettsville, and Nashville?"
     a: "Yes. CFC Mortgage helps buyers and homeowners in Hendersonville, Gallatin, Goodlettsville, White House, Portland, Madison, Nashville, and throughout Tennessee."
   - q: "How long does it take to close a mortgage in Hendersonville?"
@@ -33,7 +33,7 @@ Whether you're buying your first home in Goodlettsville, moving up near the lake
 
 - **Compare 3+ Loan Estimates** on the same day; look at APR and fees, not just the rate.
 - **Sumner County:** $476,000 Q3 2026 median sale price; $446,000 in September with **4.32 months of supply** (RealTracs data).
-- **Rates:** Freddie Mac's 30-year average was **7.32%** on Oct. 22, 2026.
+- **Rates:** Freddie Mac's 30-year average eased slightly in late October 2026 but stayed well above a year earlier.
 - **Loan options:** conventional, FHA, VA, USDA, jumbo, and DSCR through multiple lenders.
 - **Homeowners:** refinance for a clear goal and check your break-even point first.
 
@@ -98,7 +98,7 @@ New to buying? Start with our [First-Time Home Buyer Guide for Hendersonville](/
 
 ## Refinancing in Hendersonville: what homeowners should know
 
-Freddie Mac's 30-year average was **7.32%** on Oct. 22, 2026, up from 6.19% a year earlier ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). For many Hendersonville homeowners, a refinance just to lower the rate won't pay off right now. It can still make sense to:
+Freddie Mac's 30-year average in late October 2026 was well above where it stood a year earlier ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). For many Hendersonville homeowners, a refinance just to lower the rate won't pay off right now. It can still make sense to:
 
 - **Drop FHA mortgage insurance** by moving to a conventional loan once you have enough equity. Rising Sumner County values may help.
 - **Take cash out** for a renovation, a pool, or to pay off higher-interest debt.
@@ -121,4 +121,4 @@ Call **(615) 357-7800** or visit [www.hendersonvillemtg.com](https://www.henders
 
 *Sources: Freddie Mac PMMS, Oct. 22, 2026; Zeitlin Sotheby's International Realty (RealTracs data), Q3 2026; RealTracs via Grant Hammond, September 2026 (preliminary); FHFA 2026 conforming loan limits; USDA; Consumer Financial Protection Bureau; Hendersonville Chamber of Commerce; U.S. Census Bureau. Figures change; timelines are typical estimates, not guarantees.*
 
-*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification.*
+*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

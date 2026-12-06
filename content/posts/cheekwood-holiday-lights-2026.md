@@ -1,6 +1,7 @@
 ---
 title: "Cheekwood Holiday LIGHTS 2026: Dates, Tickets and Tips"
 date: 2026-11-27T16:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Cheekwood Holiday LIGHTS 2026 runs Nov. 20 to Jan. 3. See ticket prices, discount nights, closed dates and tips for Hendersonville families and buyers."
 tags: ["cheekwood", "holiday lights", "nashville christmas", "hendersonville tn", "holiday events", "middle tennessee"]
 keywords: ["cheekwood holiday lights 2026", "cheekwood tickets 2026", "nashville christmas lights", "holiday lights near hendersonville tn", "things to do near hendersonville in december"]
@@ -68,7 +69,7 @@ Many families like being close enough to enjoy Nashville's holiday events while 
 
 - **Prices:** Hendersonville's median sale price was $513,143 for the three months ending October 2026, up 2.6%, per Redfin.
 - **Negotiating room:** About 37.8% of homes had price drops in October.
-- **Rates:** Freddie Mac's 30-year average was 7.21% on November 25, 2026.
+- **Rates:** Freddie Mac's 30-year average dipped slightly in late November 2026 but stayed near recent highs.
 - **Loan limits:** Sumner County's 2027 conforming limit rises to $1,086,750, so some higher-priced homes can use a conforming loan instead of a jumbo loan.
 
 ## Is the Holiday Season a Good Time to Buy?

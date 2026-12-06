@@ -1,6 +1,7 @@
 ---
 title: "Why Investors Choose CFC Mortgage in Hendersonville TN"
 date: 2026-11-15T07:15:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Why do investors choose CFC Mortgage in Hendersonville? Compare DSCR loans that qualify on rent, and review Sumner County loan limits with a local broker."
 tags: ["hendersonville investors", "DSCR", "rental property", "Sumner County", "Hendersonville TN", "investment property"]
 keywords: ["why investors choose CFC Mortgage Hendersonville", "DSCR loan Hendersonville TN", "Sumner County rental property financing", "investment property mortgage Hendersonville TN", "buy a rental in Hendersonville TN"]
@@ -55,7 +56,7 @@ Because Sumner County is a high-cost area for 2026, some larger loan amounts may
 
 A broker can compare those paths. That is the point of calling CFC Mortgage instead of starting over at a new bank for every property.
 
-Freddie Mac's 30-year conventional average was **7.11%** on November 12, 2026, the lowest level in seven weeks. That survey is for owner-occupied, conforming loans. Investor pricing is typically higher, so use the weekly average as context and compare actual estimates.
+Freddie Mac's 30-year conventional average fell to its lowest level in seven weeks on November 12, 2026. That survey is for owner-occupied, conforming loans. Investor pricing is typically higher, so use the weekly average as context and compare actual estimates.
 
 If you also want background on the town itself, our [living in Hendersonville](/posts/living-in-hendersonville-tn/) guide is written for residents but is useful context for out-of-area investors.
 
@@ -93,4 +94,4 @@ This guide was written by the team at **CFC Mortgage — Hendersonville**, part 
 
 ---
 
-*Coastal Funding Corporation (CFC Mortgage — Hendersonville) | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (615) 357-7800 | www.hendersonvillemtg.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation (CFC Mortgage — Hendersonville) | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (615) 357-7800 | www.hendersonvillemtg.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

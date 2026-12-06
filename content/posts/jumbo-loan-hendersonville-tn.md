@@ -1,6 +1,7 @@
 ---
 title: "Jumbo Loan Hendersonville TN: 2027 Limit Rises to $1,086,750"
 date: 2026-11-26T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Jumbo loan Hendersonville TN guide: Sumner County's 2027 conforming limit rises to $1,086,750. See when you need a jumbo, typical requirements and rates."
 tags: ["jumbo loan", "hendersonville tn", "sumner county", "loan limits", "2027 loan limits", "luxury homes"]
 keywords: ["jumbo loan hendersonville tn", "sumner county conforming loan limit 2027", "jumbo mortgage nashville area", "high balance conforming loan tennessee", "jumbo loan requirements"]
@@ -16,7 +17,7 @@ faq:
   - q: "What do I need to qualify for a jumbo loan?"
     a: "Jumbo lenders often look for a larger down payment, a higher credit score, a lower debt-to-income ratio and several months of cash reserves. Requirements vary by lender."
   - q: "Are jumbo loan rates higher than conforming rates?"
-    a: "Not always. On November 25, 2026, Mortgage News Daily's 30-year jumbo index was 7.40%, compared with 7.26% for its standard 30-year fixed index. Pricing depends on the lender and your profile."
+    a: "Not always. On November 25, 2026, Mortgage News Daily's 30-year jumbo index was only slightly above its standard 30-year fixed index. Pricing depends on the lender and your profile."
   - q: "Can I avoid a jumbo loan with a bigger down payment?"
     a: "Yes. If your down payment brings the loan to $1,086,750 or less in 2027, it can be a conforming loan in Sumner County instead of a jumbo loan."
 ---
@@ -31,7 +32,7 @@ The Federal Housing Finance Agency (FHFA) announced the 2027 limits on November 
 - **That's up $57,500** from the 2026 Sumner County limit of $1,029,250.
 - **New limits apply to loans delivered starting January 1, 2027,** per Fannie Mae.
 - **Some 2026 jumbo buyers become conforming buyers in 2027,** if their loan lands between $1,029,250 and $1,086,750.
-- **Jumbo rates were close to conforming rates** this week: 7.40% vs. 7.26% on Mortgage News Daily's index (Nov. 25, 2026).
+- **Jumbo rates were close to conforming rates** this week on Mortgage News Daily's index (Nov. 25, 2026).
 
 ## What Is the 2027 Conforming Loan Limit in Sumner County?
 
@@ -91,16 +92,16 @@ Jumbo loans aren't bought by Fannie Mae or Freddie Mac, so each lender sets its 
 
 Not by much right now. Here's the latest published data:
 
-| Index | Date | Rate |
+| Index | Date | Trend |
 |---|---|---|
-| Mortgage News Daily 30-year fixed | Nov. 25, 2026 | 7.26% |
-| Mortgage News Daily 30-year jumbo | Nov. 25, 2026 | 7.40% |
-| MBA 30-year jumbo (weekly survey) | Released Nov. 18, 2026 | 7.31% |
-| Freddie Mac 30-year fixed (conforming) | Nov. 25, 2026 | 7.21% |
+| Mortgage News Daily 30-year fixed | Nov. 25, 2026 | Two-week low |
+| Mortgage News Daily 30-year jumbo | Nov. 25, 2026 | Slightly above the standard 30-year |
+| MBA 30-year jumbo (weekly survey) | Released Nov. 18, 2026 | Close to conforming averages |
+| Freddie Mac 30-year fixed (conforming) | Nov. 25, 2026 | Dipped from the week before |
 
-*Sources: [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates); MBA via Mortgage News Daily; [Freddie Mac PMMS](https://www.freddiemac.com/pmms). Market averages, not offers.*
+*Sources: [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates); MBA via Mortgage News Daily; [Freddie Mac PMMS](https://www.freddiemac.com/pmms). Market trends, not offers.*
 
-Some jumbo borrowers also look at adjustable-rate mortgages (ARMs). An **ARM** has a fixed rate for a set number of years, then adjusts. Mortgage News Daily's 7/6 SOFR ARM index was 6.60% on November 25. ARMs carry the risk of higher payments later, so they fit best if you have a clear plan.
+Some jumbo borrowers also look at adjustable-rate mortgages (ARMs). An **ARM** has a fixed rate for a set number of years, then adjusts. Mortgage News Daily's 7/6 SOFR ARM index ran below the 30-year fixed on November 25. ARMs carry the risk of higher payments later, so they fit best if you have a clear plan.
 
 ## Jumbo vs. Conventional: How to Choose
 
@@ -124,7 +125,7 @@ Jumbo lenders often look for a larger down payment, a higher credit score, a low
 
 ### Are jumbo loan rates higher than conforming rates?
 
-Not always. On November 25, 2026, Mortgage News Daily's 30-year jumbo index was 7.40%, compared with 7.26% for its standard 30-year fixed index. Pricing depends on the lender and your profile.
+Not always. On November 25, 2026, Mortgage News Daily's 30-year jumbo index was only slightly above its standard 30-year fixed index. Pricing depends on the lender and your profile.
 
 ### Can I avoid a jumbo loan with a bigger down payment?
 

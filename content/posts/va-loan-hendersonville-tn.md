@@ -1,7 +1,7 @@
 ---
 title: "VA Loans in Hendersonville, TN: A Veterans Day Guide"
 date: 2026-10-21T06:10:00-05:00
-lastmod: 2026-10-21T06:10:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "A VA loan in Hendersonville, TN can mean $0 down and no monthly mortgage insurance. See 2026 funding fees, rates, and local Veterans Day events."
 tags: ["va loan hendersonville tn", "veterans day", "va funding fee", "sumner county", "zero down mortgage"]
 author: "CFC Mortgage — Hendersonville"
@@ -74,8 +74,8 @@ Yes. VA lets sellers pay a buyer's closing costs, but **seller concessions** (ex
 
 ## What are VA rates right now?
 
-- **Freddie Mac PMMS:** the 30-year fixed averaged **7.40%** as of October 15, 2026, unchanged from the week before and up from 6.27% a year earlier. The 15-year fixed averaged **6.71%**. ([Freddie Mac](https://www.freddiemac.com/pmms))
-- **Mortgage News Daily:** on October 20, 2026, its daily index showed a top-tier 30-year fixed at **7.40%**, 30-year FHA at **7.02%**, 30-year VA at **7.04%**, and 30-year jumbo at **7.65%**. ([Mortgage News Daily](https://www.mortgagenewsdaily.com/))
+- **Freddie Mac PMMS:** the 30-year fixed average was unchanged from the week before as of October 15, 2026, holding near recent highs and well above a year earlier. The 15-year fixed average stayed below it. ([Freddie Mac](https://www.freddiemac.com/pmms))
+- **Mortgage News Daily:** on October 20, 2026, its daily index showed FHA and VA running slightly below a top-tier 30-year fixed, and jumbo running a bit above it. ([Mortgage News Daily](https://www.mortgagenewsdaily.com/))
 
 Notice that the VA index was well below the conventional 30-year index on the same day. Your own rate will depend on your credit, the lender, and the loan details.
 

@@ -1,8 +1,8 @@
 ---
 title: "Sumner County Housing Market Report: Fall 2026 Update"
 date: 2026-10-21T06:00:00-05:00
-lastmod: 2026-10-21T06:00:00-05:00
-description: "Sumner County housing market fall 2026: $476K Q3 median, 4.32 months of supply, 7.40% rates, and what it means for Hendersonville buyers and sellers."
+lastmod: 2026-12-06T13:00:00-06:00
+description: "Sumner County housing market fall 2026: $476K Q3 median, 4.32 months of supply, higher rates, and what it means for Hendersonville buyers and sellers."
 tags: ["sumner county housing market", "hendersonville tn real estate", "middle tennessee home prices", "mortgage rates", "dscr"]
 author: "CFC Mortgage — Hendersonville"
 image: "images/sumner-county-housing-market-fall-2026.jpg"
@@ -15,7 +15,7 @@ faq:
   - q: "How long do homes take to sell in Sumner County?"
     a: "Homes averaged 38 days on market in Q3 2026, up from 33 days a year earlier. Closed sales in September 2026 averaged 34 days."
   - q: "What are mortgage rates right now?"
-    a: "Freddie Mac's 30-year fixed average was 7.40% as of October 15, 2026. Your own rate depends on credit, down payment, loan type, and lender."
+    a: "Freddie Mac's 30-year fixed average held near recent highs as of October 15, 2026. Your own rate depends on credit, down payment, loan type, and lender."
   - q: "What loan options are available for Sumner County buyers?"
     a: "Coastal Funding offers conventional, FHA, VA, USDA, and jumbo loans for primary residences in Tennessee, plus DSCR loans for investment properties."
 draft: false
@@ -28,7 +28,7 @@ If you're thinking about buying or selling in Hendersonville, Gallatin, or anywh
 
 - Sumner County's **Q3 2026 median sale price was $476,000**, the highest third-quarter median in five years of comparable data (Zeitlin Sotheby's International Realty, RealTracs data).
 - **September 2026:** 349 closings at a **$446,000 median**, 34 average days on market, and **4.32 months of supply** (RealTracs via Grant Hammond, preliminary).
-- Mortgage rates are higher than last year: Freddie Mac's 30-year average was **7.40%** on October 15, 2026, versus 6.27% a year earlier.
+- Mortgage rates are higher than last year: Freddie Mac's 30-year average in mid-October 2026 was well above its level a year earlier.
 - Buyers have more time to shop than in past years. Sellers still benefit from tighter supply than most of the region.
 
 ## What do the Q3 2026 numbers show for Sumner County?
@@ -62,8 +62,8 @@ Greater Nashville REALTORS® reported a September 2026 residential median of **$
 
 ## Where are mortgage rates in October 2026?
 
-- **Freddie Mac PMMS:** the 30-year fixed averaged **7.40%** as of October 15, 2026, unchanged from the week before and up from 6.27% a year earlier. The 15-year fixed averaged **6.71%**. ([Freddie Mac](https://www.freddiemac.com/pmms))
-- **Mortgage News Daily:** on October 20, 2026, its daily index showed a top-tier 30-year fixed at **7.40%**, 30-year FHA at **7.02%**, 30-year VA at **7.04%**, and 30-year jumbo at **7.65%**. ([Mortgage News Daily](https://www.mortgagenewsdaily.com/))
+- **Freddie Mac PMMS:** the 30-year fixed average was unchanged from the week before as of October 15, 2026, holding near recent highs and well above a year earlier. The 15-year fixed average stayed below it. ([Freddie Mac](https://www.freddiemac.com/pmms))
+- **Mortgage News Daily:** on October 20, 2026, its daily index showed FHA and VA running slightly below a top-tier 30-year fixed, and jumbo running a bit above it. ([Mortgage News Daily](https://www.mortgagenewsdaily.com/))
 
 Rates have bounced around a lot this fall, so averages are only a starting point. Your actual rate depends on your credit, down payment, loan type, and the lender. As a broker, we can compare pricing from multiple lenders on the same day.
 
@@ -102,7 +102,7 @@ Homes averaged 38 days on market in Q3 2026, up from 33 days a year earlier. Clo
 
 ### What are mortgage rates right now?
 
-Freddie Mac's 30-year fixed average was 7.40% as of October 15, 2026. Your own rate depends on credit, down payment, loan type, and lender.
+Freddie Mac's 30-year fixed average held near recent highs as of October 15, 2026. Your own rate depends on credit, down payment, loan type, and lender.
 
 ### What loan options are available for Sumner County buyers?
 

@@ -1,6 +1,7 @@
 ---
 title: "Hendersonville TN Holiday Events 2026 and House-Hunting Tips"
 date: 2026-11-24T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Hendersonville TN holiday events 2026: the Thanksgiving Indian Lake Loop, Dec. 5 boat parade and Dec. 6 Christmas parade, plus house-hunting tips."
 tags: ["hendersonville tn", "holiday events", "thanksgiving", "christmas parade", "old hickory lake", "sumner county"]
 keywords: ["hendersonville tn holiday events 2026", "hendersonville christmas parade 2026", "hendersonville christmas boat parade", "indian lake loop thanksgiving", "buying a house in hendersonville during the holidays"]
@@ -31,7 +32,7 @@ Few places do the holidays like Hendersonville and Sumner County. If you live he
 - **Saturday, Dec. 5:** Deck the Hulls Christmas Boat Parade on Old Hickory Lake, 5:30 to 8 p.m., free to watch.
 - **Sunday, Dec. 6:** HolidayFest Christmas Parade at 2 p.m. on Main Street, with the tree lighting at Memorial Park.
 - **For buyers:** Holiday weeks are quieter, and 37.8% of Hendersonville homes had price drops through October, per Redfin.
-- **Rates:** Freddie Mac's 30-year average was 7.28% on Nov. 19, 2026.
+- **Rates:** Freddie Mac's 30-year average rose for a second week on Nov. 19, 2026.
 
 ## What Holiday Events Are in Hendersonville TN in 2026?
 
@@ -65,7 +66,7 @@ For prepared buyers, it often is. Here's why:
 - **More flexible sellers.** Redfin data in our [Hendersonville TN housing market update for November 2026](/posts/hendersonville-tn-housing-market-november-2026/) showed 37.8% of homes with price drops and fewer sales than a year earlier.
 - **Steadier prices.** Redfin reported a $513,143 median sale price for the three months ending October 2026, up 2.6% from a year earlier.
 
-Rates moved up before Thanksgiving. Freddie Mac's [weekly survey](https://www.freddiemac.com/pmms) showed the 30-year fixed at 7.28% on November 19, up from 7.11% a week earlier. Mortgage News Daily's index had the 30-year FHA at 6.96% and the 30-year VA at 6.97% on November 23. These are averages, not offers.
+Rates moved up before Thanksgiving. Freddie Mac's [weekly survey](https://www.freddiemac.com/pmms) showed the 30-year fixed rising on November 19 from a week earlier. Mortgage News Daily's FHA and VA indexes ran slightly below conventional rates on November 23. These are market trends, not offers.
 
 ## How Can You House Hunt Between Holiday Events?
 

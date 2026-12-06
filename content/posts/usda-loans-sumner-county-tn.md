@@ -1,6 +1,7 @@
 ---
 title: "USDA Loans in Sumner County TN: Who Qualifies in 2026"
 date: 2026-10-27T07:15:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Want a zero-down home near Hendersonville? See which Sumner County areas may qualify for USDA loans, 2026 income limits, new fees, and how to check yours."
 tags: ["usda loan", "sumner county", "hendersonville tn", "zero down mortgage", "first-time home buyer"]
 keywords: ["usda loan sumner county tn", "usda eligible areas near hendersonville tn", "usda income limits sumner county 2026", "zero down home loan tennessee", "usda loan portland tn"]
@@ -68,10 +69,10 @@ USDA counts income from **all adults in the household**, not only the people on 
 
 For fiscal year 2027, which began October 1, 2026, USDA set the upfront guarantee fee at **1.00%** and the annual fee at **0.35%**. The fee that applies is based on the date of USDA's conditional commitment, so loans approved now use the new rates. The upfront fee can usually be financed into the loan.
 
-| Fee (FY2027) | Rate | Example on a $300,000 loan |
+| Fee (FY2027) | Rate | How it's paid |
 |---|---|---|
-| Upfront guarantee fee | 1.00% | $3,000 (can be financed) |
-| Annual fee | 0.35% | About $87.50 per month to start |
+| Upfront guarantee fee | 1.00% of the loan | At closing, or financed into the loan |
+| Annual fee | 0.35% of the balance | Divided into monthly installments |
 
 ## Who Qualifies for a USDA Guaranteed Loan?
 
@@ -95,7 +96,7 @@ If you've served, compare USDA with our [VA loan guide for Hendersonville](/post
 
 ## Is Now a Good Time to Buy in Sumner County?
 
-Mortgage News Daily reported a 30-year fixed average of **7.33%** on October 26, 2026. Not having to save a down payment can help you buy sooner. The trade-off is a larger loan balance. For current prices and inventory, see our [Sumner County housing market fall 2026](/posts/sumner-county-housing-market-fall-2026/) update.
+Mortgage rates stayed elevated in late October 2026, per Mortgage News Daily. Not having to save a down payment can help you buy sooner. The trade-off is a larger loan balance. For current prices and inventory, see our [Sumner County housing market fall 2026](/posts/sumner-county-housing-market-fall-2026/) update.
 
 ## Frequently Asked Questions
 

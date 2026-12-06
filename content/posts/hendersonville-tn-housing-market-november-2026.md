@@ -1,6 +1,7 @@
 ---
 title: "Hendersonville TN Housing Market Update: November 2026"
 date: 2026-11-17T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Hendersonville TN housing market, November 2026: a $513K median, fewer sales, more price cuts and rising Nashville-area inventory. What it means for you."
 tags: ["Hendersonville TN", "housing market", "Sumner County", "market report", "Nashville area", "home prices"]
 keywords: ["Hendersonville TN housing market", "Hendersonville home prices November 2026", "Sumner County housing market", "Nashville area home sales October 2026", "best mortgage company for Hendersonville TN home buyers"]
@@ -16,7 +17,7 @@ faq:
   - q: "How is the wider Nashville-area market doing?"
     a: "Greater Nashville REALTORS® reported 2,540 closings in October 2026, down 12% from a year earlier, with a residential median price of $499,990 compared with $515,000 last October."
   - q: "What are mortgage rates doing in November 2026?"
-    a: "Freddie Mac's 30-year fixed average was 7.11% on November 12, 2026, while Mortgage News Daily's daily index was 7.51% on November 16, 2026. These are national averages, not quotes."
+    a: "Freddie Mac's 30-year fixed average eased to a seven-week low on November 12, 2026, while Mortgage News Daily's daily index climbed to its highest level in more than a month on November 16. These are national trends, not quotes."
   - q: "How do I get started buying in Hendersonville?"
     a: "Get preapproved so you can negotiate with confidence. Call CFC Mortgage at (615) 357-7800 or visit www.hendersonvillemtg.com."
 ---
@@ -31,7 +32,7 @@ Every fall we look at the numbers for Hendersonville and Sumner County. This upd
 - **Fewer sales:** 242 Hendersonville homes sold in October, down from 275 a year earlier.
 - **More price cuts:** 37.8% of Hendersonville homes had price drops, up 6.6 points.
 - **Nashville area:** 2,540 closings in October, down 12%, with more inventory and fewer pending sales (Greater Nashville REALTORS®).
-- **Rates:** Freddie Mac's 30-year average was 7.11% on November 12, 2026.
+- **Rates:** Freddie Mac's 30-year average eased for a fourth straight week on November 12, 2026.
 
 ## What Do the Hendersonville Numbers Show?
 
@@ -71,7 +72,7 @@ Nationally, the [National Association of REALTORS®](https://www.nar.realtor/new
 
 ## How Are Mortgage Rates Affecting Hendersonville Buyers?
 
-Rates are the main reason the market is slower. [Freddie Mac](https://www.freddiemac.com/pmms) put the 30-year fixed average at **7.11%** on November 12, 2026, down for a fourth straight week but up from 6.24% a year earlier. Mortgage News Daily's daily index was **7.51%** for a top-tier 30-year scenario on November 16, 2026, its highest in more than a month.
+Rates are the main reason the market is slower. [Freddie Mac](https://www.freddiemac.com/pmms) showed the 30-year fixed average down for a fourth straight week on November 12, 2026, but still above a year earlier. Mortgage News Daily's daily index climbed to its highest level in more than a month on November 16, 2026.
 
 Higher rates mean a larger payment for the same price, but they also mean less competition. Buyers who are ready now may find more room to ask for repairs, closing cost help or a better price.
 
@@ -104,7 +105,7 @@ Greater Nashville REALTORS® reported 2,540 closings in October 2026, down 12% f
 
 ### What are mortgage rates doing in November 2026?
 
-Freddie Mac's 30-year fixed average was 7.11% on November 12, 2026, while Mortgage News Daily's daily index was 7.51% on November 16, 2026. These are national averages, not quotes.
+Freddie Mac's 30-year fixed average eased to a seven-week low on November 12, 2026, while Mortgage News Daily's daily index climbed to its highest level in more than a month on November 16. These are national trends, not quotes.
 
 ### How do I get started buying in Hendersonville?
 
